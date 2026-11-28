@@ -1,26 +1,27 @@
-MODY UNIVERSITY OF SCIENCE AND TECHNOLOGY
+#MODY UNIVERSITY OF SCIENCE AND TECHNOLOGY
 School of Engineering and Technology
 
 
 ￼
 
 
-PYTHON PROGRAMMING LAB
+DAA LAB
 LAB RECORD
 
 
 
-Student Name: Priyanka Meena Enrollment Number: 250001
+Student Name: Priya
+Enrollment Number: 240081
 
 
 Faculty Name: Dr. P. K. Bishnoi
 
 
 
-Mody University of Science and Technology School of Engineering and Technology Lakshmangarh, Rajasthan
+#Mody University of Science and Technology School of Engineering and Technology Lakshmangarh, Rajasthan
 
 
-INDEX
+#INDEX
 INDEX
 S. No.ProgramLink
 1Addition of Two NumbersProgram 1
