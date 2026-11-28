@@ -54,3 +54,31 @@
 | 28 | Addition of Two Numbers | [Click Here](#program-28) |
 | 29 | Prim's Algorithm | [Click Here](#program-29) |
 | 30 | Fractional Knapsack Using Greedy Algorithm | [Click Here](#program-30) |
+
+
+
+
+
+## Program 1: Finding execution time
+
+**Aim** To write a Python program to find the excution time Program
+
+```python
+import time
+
+start = time.time()
+
+for i in range(1000000):
+    pass
+
+end = time.time()
+
+print("Execution Time:", end - start, "seconds")
+```
+
+### Sample Output
+
+![Output](images/program1.png)
+
+[Back to Index](#index)
+
