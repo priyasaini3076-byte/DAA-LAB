@@ -790,3 +790,673 @@ D = 6
 [Back to Index](#index)
 
 
+## Program 13: Dynamic Programming
+
+### Aim
+To write a Python program to implement Fibonacci series using Dynamic Programming.
+
+### Program
+
+```python
+def fib(n):
+    dp = [0] * (n + 1)
+    dp[1] = 1
+
+    for i in range(2, n + 1):
+        dp[i] = dp[i-1] + dp[i-2]
+
+    return dp[n]
+
+print(fib(5))
+```
+
+### Sample Output
+
+```text
+5
+```
+
+### Output Image
+![Program 13 Output](Program13.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 14: Recursion
+
+### Aim
+To write a Python program to implement Fibonacci series using Recursion.
+
+### Program
+
+```python
+def fib(n):
+    if n <= 1:
+        return n
+    return fib(n-1) + fib(n-2)
+
+print(fib(5))
+```
+
+### Sample Output
+
+```text
+5
+```
+
+### Output Image
+![Program 14 Output](Program14.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 15: Addition of Two Numbers
+
+### Aim
+To write a Python program to find the addition of two numbers.
+
+### Program
+
+```python
+a = 10
+b = 20
+
+sum = a + b
+
+print("Sum =", sum)
+```
+
+### Sample Output
+
+```text
+Sum = 30
+```
+
+### Output Image
+![Program 15 Output](Program15.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 16: Largest of Three Numbers
+
+### Aim
+To write a Python program to find the largest of three numbers.
+
+### Program
+
+```python
+a = 10
+b = 25
+c = 15
+
+if a >= b and a >= c:
+    print("Largest =", a)
+elif b >= a and b >= c:
+    print("Largest =", b)
+else:
+    print("Largest =", c)
+```
+
+### Sample Output
+
+```text
+Largest = 25
+```
+
+### Output Image
+![Program 16 Output](Program16.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 17: Factorial of a Number
+
+### Aim
+To write a Python program to find the factorial of a number.
+
+### Program
+
+```python
+n = 5
+fact = 1
+
+for i in range(1, n + 1):
+    fact = fact * i
+
+print("Factorial =", fact)
+```
+
+### Sample Output
+
+```text
+Factorial = 120
+```
+
+### Output Image
+![Program 17 Output](Program17.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 18: Prime Number Check
+
+### Aim
+To write a Python program to check whether a number is prime or not.
+
+### Program
+
+```python
+n = 7
+
+if n > 1:
+    for i in range(2, n):
+        if n % i == 0:
+            print("Not a Prime Number")
+            break
+    else:
+        print("Prime Number")
+else:
+    print("Not a Prime Number")
+```
+
+### Sample Output
+
+```text
+Prime Number
+```
+
+### Output Image
+![Program 18 Output](Program18.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 19: Fibonacci Series
+
+### Aim
+To write a Python program to print the Fibonacci series.
+
+### Program
+
+```python
+n = 7
+
+a = 0
+b = 1
+
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+```
+
+### Sample Output
+
+```text
+0 1 1 2 3 5 8
+```
+
+### Output Image
+![Program 19 Output](Program19.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 20: Bubble Sort
+
+### Aim
+To write a Python program to sort elements using Bubble Sort.
+
+### Program
+
+```python
+arr = [5, 2, 8, 1, 3]
+
+n = len(arr)
+
+for i in range(n):
+    for j in range(0, n-i-1):
+        if arr[j] > arr[j+1]:
+            arr[j], arr[j+1] = arr[j+1], arr[j]
+
+print("Sorted Array:", arr)
+```
+
+### Sample Output
+
+```text
+Sorted Array: [1, 2, 3, 5, 8]
+```
+
+### Output Image
+![Program 20 Output](Program20.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 21: Selection Sort
+
+### Aim
+To write a Python program to sort elements using Selection Sort.
+
+### Program
+
+```python
+arr = [64, 25, 12, 22, 11]
+
+n = len(arr)
+
+for i in range(n):
+    min_index = i
+
+    for j in range(i+1, n):
+        if arr[j] < arr[min_index]:
+            min_index = j
+
+    arr[i], arr[min_index] = arr[min_index], arr[i]
+
+print("Sorted Array:", arr)
+```
+
+### Sample Output
+
+```text
+Sorted Array: [11, 12, 22, 25, 64]
+```
+
+### Output Image
+![Program 21 Output](Program21.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 22: Insertion Sort
+
+### Aim
+To write a Python program to sort elements using Insertion Sort.
+
+### Program
+
+```python
+arr = [12, 11, 13, 5, 6]
+
+for i in range(1, len(arr)):
+    key = arr[i]
+    j = i - 1
+
+    while j >= 0 and key < arr[j]:
+        arr[j + 1] = arr[j]
+        j -= 1
+
+    arr[j + 1] = key
+
+print("Sorted Array:", arr)
+```
+
+### Sample Output
+
+```text
+Sorted Array: [5, 6, 11, 12, 13]
+```
+
+### Output Image
+![Program 22 Output](Program22.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 23: Merge Sort
+
+### Aim
+To write a Python program to sort elements using Merge Sort.
+
+### Program
+
+```python
+def merge_sort(arr):
+    if len(arr) > 1:
+        mid = len(arr) // 2
+
+        left = arr[:mid]
+        right = arr[mid:]
+
+        merge_sort(left)
+        merge_sort(right)
+
+        i = j = k = 0
+
+        while i < len(left) and j < len(right):
+            if left[i] < right[j]:
+                arr[k] = left[i]
+                i += 1
+            else:
+                arr[k] = right[j]
+                j += 1
+            k += 1
+
+        while i < len(left):
+            arr[k] = left[i]
+            i += 1
+            k += 1
+
+        while j < len(right):
+            arr[k] = right[j]
+            j += 1
+            k += 1
+
+arr = [38, 27, 43, 3, 9, 82, 10]
+
+merge_sort(arr)
+
+print("Sorted Array:", arr)
+```
+
+### Sample Output
+
+```text
+Sorted Array: [3, 9, 10, 27, 38, 43, 82]
+```
+
+### Output Image
+![Program 23 Output](Program23.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 24: Quick Sort
+
+### Aim
+To write a Python program to sort elements using Quick Sort.
+
+### Program
+
+```python
+def quick_sort(arr):
+    if len(arr) <= 1:
+        return arr
+
+    pivot = arr[0]
+
+    left = [x for x in arr[1:] if x <= pivot]
+    right = [x for x in arr[1:] if x > pivot]
+
+    return quick_sort(left) + [pivot] + quick_sort(right)
+
+arr = [10, 7, 8, 9, 1, 5]
+
+print("Sorted Array:", quick_sort(arr))
+```
+
+### Sample Output
+
+```text
+Sorted Array: [1, 5, 7, 8, 9, 10]
+```
+
+### Output Image
+![Program 24 Output](Program24.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 25: Linear Search
+
+### Aim
+To write a Python program to search an element using Linear Search.
+
+### Program
+
+```python
+arr = [10, 20, 30, 40, 50]
+
+key = 30
+
+for i in range(len(arr)):
+    if arr[i] == key:
+        print("Element found at position", i + 1)
+        break
+else:
+    print("Element not found")
+```
+
+### Sample Output
+
+```text
+Element found at position 3
+```
+
+### Output Image
+![Program 25 Output](Program25.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 26: Binary Search
+
+### Aim
+To write a Python program to search an element using Binary Search.
+
+### Program
+
+```python
+arr = [50, 10, 40, 20, 30]
+
+arr.sort()
+
+key = 30
+
+low = 0
+high = len(arr) - 1
+
+while low <= high:
+    mid = (low + high) // 2
+
+    if arr[mid] == key:
+        print("Element found at position", mid + 1)
+        break
+    elif arr[mid] < key:
+        low = mid + 1
+    else:
+        high = mid - 1
+else:
+    print("Element not found")
+```
+
+### Sample Output
+
+```text
+Element found at position 3
+```
+
+### Output Image
+![Program 26 Output](Program26.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 27: Kruskal's Algorithm
+
+### Aim
+To write a Python program to implement Kruskal's Algorithm to find the Minimum Spanning Tree (MST).
+
+### Program
+
+```python
+vertices = ['A', 'B', 'C', 'D', 'E']
+
+edges = [
+    ('A', 'B', 2),
+    ('A', 'C', 3),
+    ('B', 'C', 1),
+    ('B', 'D', 4),
+    ('C', 'D', 5),
+    ('C', 'E', 6),
+    ('D', 'E', 2)
+]
+
+parent = {v: v for v in vertices}
+
+def find(v):
+    if parent[v] != v:
+        parent[v] = find(parent[v])
+    return parent[v]
+
+mst = []
+edges.sort(key=lambda x: x[2])
+
+for u, v, w in edges:
+    root_u = find(u)
+    root_v = find(v)
+
+    if root_u != root_v:
+        mst.append((u, v, w))
+        parent[root_u] = root_v
+
+print("Minimum Spanning Tree:")
+total = 0
+
+for u, v, w in mst:
+    print(u, "-", v, ":", w)
+    total += w
+
+print("Total Weight:", total)
+```
+
+### Sample Output
+
+```text
+Minimum Spanning Tree:
+B - C : 1
+A - B : 2
+D - E : 2
+B - D : 4
+Total Weight: 9
+```
+
+### Output Image
+![Program 27 Output](Program27.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 28: Prim's Algorithm
+
+### Aim
+To write a Python program to implement Prim's Algorithm to find the Minimum Spanning Tree (MST).
+
+### Program
+
+```python
+import heapq
+
+graph = {
+    'A': [('B', 2), ('C', 3)],
+    'B': [('A', 2), ('C', 1), ('D', 4)],
+    'C': [('A', 3), ('B', 1), ('D', 5), ('E', 6)],
+    'D': [('B', 4), ('C', 5), ('E', 2)],
+    'E': [('C', 6), ('D', 2)]
+}
+
+visited = set()
+mst = []
+min_heap = [(0, 'A', None)]
+
+while min_heap:
+    weight, node, parent = heapq.heappop(min_heap)
+
+    if node in visited:
+        continue
+
+    visited.add(node)
+
+    if parent is not None:
+        mst.append((parent, node, weight))
+
+    for neighbor, w in graph[node]:
+        if neighbor not in visited:
+            heapq.heappush(min_heap, (w, neighbor, node))
+
+print("Minimum Spanning Tree:")
+total = 0
+
+for u, v, w in mst:
+    print(u, "-", v, ":", w)
+    total += w
+
+print("Total Weight:", total)
+```
+
+### Sample Output
+
+```text
+Minimum Spanning Tree:
+A - B : 2
+B - C : 1
+B - D : 4
+D - E : 2
+Total Weight: 9
+```
+
+### Output Image
+![Program 28 Output](Program28.png)
+
+[Back to Index](#index)
+
+---
+
+## Program 29: Fractional Knapsack Using Greedy Algorithm
+
+### Aim
+To write a Python program to implement Fractional Knapsack using the Greedy Algorithm.
+
+### Program
+
+```python
+def fractional_knapsack(items, capacity):
+    items.sort(key=lambda x: x[1] / x[0], reverse=True)
+
+    total_value = 0
+
+    for weight, value in items:
+        if capacity >= weight:
+            capacity -= weight
+            total_value += value
+        else:
+            total_value += value * (capacity / weight)
+            break
+
+    return total_value
+
+items = [(10, 60), (20, 100), (30, 120)]
+capacity = 50
+
+print("Maximum Value:", fractional_knapsack(items, capacity))
+```
+
+### Sample Output
+
+```text
+Maximum Value: 240.0
+```
+
+### Output Image
+![Program 29 Output](Program29.png)
+
+[Back to Index](#index)
+
+
