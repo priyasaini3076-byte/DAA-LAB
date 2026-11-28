@@ -1,4 +1,22 @@
 
+# DAA LAB RECORD
+
+<br>
+
+## Student Name: Your Name
+
+## Enrollment Number: Your Number
+
+## Faculty Name: Dr. P. K. Bishnoi
+
+<br>
+
+### Mody University of Science and Technology
+### School of Engineering and Technology
+### Lakshmangarh, Rajasthan
+
+---
+
 # INDEX
 
 | S. No. | Program | Link |
