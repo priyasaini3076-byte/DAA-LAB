@@ -327,3 +327,466 @@ D ->
 
 [Back to Index](#index)
 
+
+## Program 7: Illustrate undirected weighted graph
+
+**Aim:** To write a Python program to illustrate an undirected weighted graph.
+
+**Program:**
+
+```python
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
+
+
+class Graph:
+    def __init__(self):
+        self.nodes = []
+
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
+
+    def add_edge(self, node1, node2, weight):
+        node1.neighbors.append((node2, weight))
+        node2.neighbors.append((node1, weight))
+
+    def print_graph(self):
+        for node in self.nodes:
+            print(node.data, "->", end=" ")
+            for neighbor, weight in node.neighbors:
+                print(f"{neighbor.data}({weight})", end=" ")
+            print()
+
+
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+
+graph.add_edge(A, B, 5)
+graph.add_edge(A, C, 3)
+graph.add_edge(B, D, 2)
+graph.add_edge(C, D, 4)
+
+graph.print_graph()
+```
+
+### Sample Output
+
+```text
+A -> B(5) C(3)
+B -> A(5) D(2)
+C -> A(3) D(4)
+D -> B(2) C(4)
+```
+
+**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 44 32 PM
+
+[Back to Index](#index)
+
+---
+
+## Program 8: Illustrate directed weighted graph
+
+**Aim:** To write a Python program to illustrate a directed weighted graph.
+
+**Program:**
+
+```python
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
+
+
+class Graph:
+    def __init__(self):
+        self.nodes = []
+
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
+
+    def add_edge(self, node1, node2, weight):
+        node1.neighbors.append((node2, weight))
+
+    def print_graph(self):
+        for node in self.nodes:
+            print(node.data, "->", end=" ")
+            for neighbor, weight in node.neighbors:
+                print(f"{neighbor.data}({weight})", end=" ")
+            print()
+
+
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+
+graph.add_edge(A, B, 5)
+graph.add_edge(A, C, 3)
+graph.add_edge(B, D, 2)
+graph.add_edge(C, D, 4)
+
+graph.print_graph()
+```
+
+### Sample Output
+
+```text
+A -> B(5) C(3)
+B -> D(2)
+C -> D(4)
+D ->
+```
+
+**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 45 11 PM
+
+[Back to Index](#index)
+
+---
+
+## Program 9: Implementing BFS
+
+**Aim:** To write a Python program to implement BFS.
+
+**Program:**
+
+```python
+from collections import deque
+
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
+
+class Graph:
+    def __init__(self):
+        self.nodes = []
+
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
+
+    def add_edge(self, node1, node2):
+        node1.neighbors.append(node2)
+        node2.neighbors.append(node1)
+
+    def BFS(self, start):
+        visited = set()
+        queue = deque([start])
+        visited.add(start)
+
+        while queue:
+            node = queue.popleft()
+            print(node.data, end=" ")
+
+            for neighbor in node.neighbors:
+                if neighbor not in visited:
+                    visited.add(neighbor)
+                    queue.append(neighbor)
+
+# Create graph
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+E = graph.add_node("E")
+
+# Add edges
+graph.add_edge(A, B)
+graph.add_edge(A, C)
+graph.add_edge(B, D)
+graph.add_edge(C, E)
+
+# Run BFS
+print("BFS Traversal:")
+graph.BFS(A)
+```
+
+### Sample Output
+
+```text
+BFS Traversal:
+A B C D E
+```
+
+**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 48 22 PM
+
+[Back to Index](#index)
+
+---
+
+## Program 10: Implementing DFS
+
+**Aim:** To write a Python program to implement DFS.
+
+**Program:**
+
+```python
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
+
+
+class Graph:
+    def __init__(self):
+        self.nodes = []
+
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
+
+    def add_edge(self, node1, node2):
+        node1.neighbors.append(node2)
+        node2.neighbors.append(node1)
+
+    # DFS Traversal
+    def DFS(self, start, visited=None):
+        if visited is None:
+            visited = set()
+
+        visited.add(start)
+        print(start.data, end=" ")
+
+        for neighbor in start.neighbors:
+            if neighbor not in visited:
+                self.DFS(neighbor, visited)
+
+
+# Create graph
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+E = graph.add_node("E")
+
+# Add edges
+graph.add_edge(A, B)
+graph.add_edge(A, C)
+graph.add_edge(B, D)
+graph.add_edge(C, E)
+
+# Run DFS
+print("DFS Traversal:")
+graph.DFS(A)
+print()
+```
+
+### Sample Output
+
+```text
+DFS Traversal:
+A B D C E
+```
+
+**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 49 30 PM
+
+[Back to Index](#index)
+
+---
+
+## Program 11: Implementing Dijkstra function
+
+**Aim:** To write a Python program to implement Dijkstra function.
+
+**Program:**
+
+```python
+import heapq
+
+class Graph:
+    def __init__(self):
+        self.nodes = set()
+        self.neighbors = {}
+
+    def add_node(self, node):
+        self.nodes.add(node)
+        self.neighbors[node] = {}
+        return node
+
+    def add_edge(self, node1, node2, weight):
+        self.neighbors[node1][node2] = weight
+
+    def dijkstra(self, source):
+        distance = {node: float('inf') for node in self.nodes}
+        distance[source] = 0
+
+        priority_queue = [(0, source)]
+
+        while priority_queue:
+            current_dist, current = heapq.heappop(priority_queue)
+
+            if current_dist > distance[current]:
+                continue
+
+            for neighbor, weight in self.neighbors[current].items():
+                new_distance = current_dist + weight
+
+                if new_distance < distance[neighbor]:
+                    distance[neighbor] = new_distance
+                    heapq.heappush(
+                        priority_queue,
+                        (new_distance, neighbor)
+                    )
+
+        return distance
+
+
+# Graph Creation
+g = Graph()
+
+A = g.add_node("A")
+B = g.add_node("B")
+C = g.add_node("C")
+D = g.add_node("D")
+
+g.add_edge(A, B, 4)
+g.add_edge(A, C, 2)
+g.add_edge(C, B, 1)
+g.add_edge(B, D, 3)
+g.add_edge(C, D, 5)
+
+# Call Dijkstra and Print Distances
+distance = g.dijkstra(A)
+
+print("Shortest distances from A:")
+for node, dist in distance.items():
+    print(node, "=", dist)
+```
+
+### Sample Output
+
+```text
+Shortest distances from A:
+A = 0
+B = 3
+C = 2
+D = 6
+```
+
+**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 52 42 PM
+
+[Back to Index](#index)
+
+---
+
+## Program 12: Implementing Bell-Man-Ford
+
+**Aim:** To write a Python program to implement Bell-Man-Ford.
+
+**Program:**
+
+```python
+class Graph:
+    def __init__(self):
+        self.nodes = set()
+        self.edges = []
+
+    def add_node(self, node):
+        self.nodes.add(node)
+        return node
+
+    def add_edge(self, node1, node2, weight):
+        self.edges.append((node1, node2, weight))
+
+    def print_graph(self):
+        print("Graph Edges:")
+        for u, v, weight in self.edges:
+            print(u, "->", v, "=", weight)
+
+    def bellman_ford(self, source):
+        distance = {
+            node: float('inf') for node in self.nodes
+        }
+        distance[source] = 0
+
+        # Relax all edges |V| - 1 times
+        for _ in range(len(self.nodes) - 1):
+            updated = False
+
+            for u, v, weight in self.edges:
+                if distance[u] != float('inf'):
+                    new_distance = distance[u] + weight
+
+                    if new_distance < distance[v]:
+                        distance[v] = new_distance
+                        updated = True
+
+            if not updated:
+                break
+
+        # Check for a negative-weight cycle
+        for u, v, weight in self.edges:
+            if (distance[u] != float('inf')
+                    and distance[u] + weight < distance[v]):
+                print("Negative weight cycle detected!")
+                return None
+
+        return distance
+
+
+# Graph Creation
+g = Graph()
+
+A = g.add_node("A")
+B = g.add_node("B")
+C = g.add_node("C")
+D = g.add_node("D")
+
+g.add_edge(A, B, 4)
+g.add_edge(A, C, 2)
+g.add_edge(B, C, -3)
+g.add_edge(C, D, 5)
+g.add_edge(B, D, 4)
+
+# Print Graph
+g.print_graph()
+
+# Call Bellman-Ford and Print Distances
+distance = g.bellman_ford(A)
+
+if distance is not None:
+    print("\nShortest distances from A:")
+    for node, dist in distance.items():
+        print(node, "=", dist)
+```
+
+### Sample Output
+
+```text
+Graph Edges:
+A -> B = 4
+A -> C = 2
+B -> C = -3
+C -> D = 5
+B -> D = 4
+
+Shortest distances from A:
+A = 0
+B = 4
+C = 1
+D = 6
+```
+
+**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 53 27 PM
+
+[Back to Index](#index)
+
+
