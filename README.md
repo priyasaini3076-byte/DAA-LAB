@@ -990,7 +990,7 @@ Prime Number
 ```
 
 ### Output Image
-![Program 18 Output]![Uploading image.png…]()
+![Program 18 Output]<img width="294" height="220" alt="image" src="https://github.com/user-attachments/assets/9924d3e7-30f0-4513-b99e-a1ea711477c1" />
 
 
 [Back to Index](#index)
@@ -1055,7 +1055,8 @@ Sorted Array: [1, 2, 3, 5, 8]
 ```
 
 ### Output Image
-![Program 20 Output](Program20.png)
+![Program 20 Output]<img width="639" height="111" alt="image" src="https://github.com/user-attachments/assets/3ad57a74-ca0d-4de6-936d-42e4c93503e9" />
+
 
 [Back to Index](#index)
 
@@ -1092,7 +1093,8 @@ Sorted Array: [11, 12, 22, 25, 64]
 ```
 
 ### Output Image
-![Program 21 Output](Program21.png)
+![Program 21 Output]<img width="507" height="58" alt="image" src="https://github.com/user-attachments/assets/b396d706-08df-47de-b901-693d07430c46" />
+
 
 [Back to Index](#index)
 
@@ -1128,7 +1130,8 @@ Sorted Array: [5, 6, 11, 12, 13]
 ```
 
 ### Output Image
-![Program 22 Output](Program22.png)
+![Program 22 Output]<img width="451" height="54" alt="image" src="https://github.com/user-attachments/assets/249f94b0-6e94-47ef-9ef0-d062eb558049" />
+
 
 [Back to Index](#index)
 
@@ -1187,7 +1190,8 @@ Sorted Array: [3, 9, 10, 27, 38, 43, 82]
 ```
 
 ### Output Image
-![Program 23 Output](Program23.png)
+![Program 23 Output]<img width="469" height="55" alt="image" src="https://github.com/user-attachments/assets/fd023124-5881-4608-81a8-6187b5261c28" />
+
 
 [Back to Index](#index)
 
@@ -1224,7 +1228,8 @@ Sorted Array: [1, 5, 7, 8, 9, 10]
 ```
 
 ### Output Image
-![Program 24 Output](Program24.png)
+![Program 24 Output]<img width="525" height="55" alt="image" src="https://github.com/user-attachments/assets/52d73c49-e1b7-41af-be85-c806d31930b6" />
+
 
 [Back to Index](#index)
 
@@ -1257,7 +1262,8 @@ Element found at position 3
 ```
 
 ### Output Image
-![Program 25 Output](Program25.png)
+![Program 25 Output]<img width="471" height="88" alt="image" src="https://github.com/user-attachments/assets/546811c8-7df0-4cc6-8ce6-8501a1f419bd" />
+
 
 [Back to Index](#index)
 
@@ -1301,7 +1307,8 @@ Element found at position 3
 ```
 
 ### Output Image
-![Program 26 Output](Program26.png)
+![Program 26 Output]<img width="463" height="73" alt="image" src="https://github.com/user-attachments/assets/673e4879-b554-45fe-ace1-f1175117a789" />
+
 
 [Back to Index](#index)
 
@@ -1367,7 +1374,8 @@ Total Weight: 9
 ```
 
 ### Output Image
-![Program 27 Output](Program27.png)
+![Program 27 Output]<img width="169" height="150" alt="image" src="https://github.com/user-attachments/assets/e664595c-de90-45bd-8bf7-12a8ecb4a919" />
+
 
 [Back to Index](#index)
 
@@ -1432,7 +1440,8 @@ Total Weight: 9
 ```
 
 ### Output Image
-![Program 28 Output](Program28.png)
+![Program 28 Output]<img width="160" height="162" alt="image" src="https://github.com/user-attachments/assets/d89f453f-62b9-4435-b6f5-714ce5330813" />
+
 
 [Back to Index](#index)
 
@@ -1469,9 +1478,8 @@ print("Maximum Value:", fractional_knapsack(items, capacity))
 
 ### Sample Output
 
-```text
-Maximum Value: 240.0
-```
+![Uploading image.png…]()
+
 
 ### Output Image
 ![Program 29 Output](Program29.png)
