@@ -1,4 +1,4 @@
-              ### Mody University of Science and Technology
+# Mody University of Science and Technology
 
 ### <img width="154" height="157" alt="image" src="https://github.com/user-attachments/assets/0660e064-d190-4e87-b097-ea3a4b961cf9" />
          
@@ -79,7 +79,8 @@ print("Execution Time:", end - start, "seconds")
 
 ### Sample Output
 
-![Output](images/program1.png)
+<img width="267" height="54" alt="image" src="https://github.com/user-attachments/assets/1f00e912-6d6d-41c2-88b1-162a9ddd62d5" />
+
 
 [Back to Index](#index)
 
@@ -114,7 +115,8 @@ Current Memory: 3992704 bytes
 Peak Memory: 3992904 bytes
 ```
 
-**Sample Output Image:** Add your screenshot here.
+**Sample Output Image:** <img width="267" height="54" alt="image" src="https://github.com/user-attachments/assets/8449eb4d-1c22-4058-b20b-33109c24de4e" />
+
 
 [Back to Index](#index)
 
@@ -155,7 +157,8 @@ X = 4 Y = 30
 X = 5 Y = 25
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 36 19 PM
+**Sample Output Image:** ![Uploading image.png…]()
+
 
 [Back to Index](#index)
 
