@@ -1,5 +1,6 @@
-              
-<img width="154" height="157" alt="image" src="https://github.com/user-attachments/assets/0660e064-d190-4e87-b097-ea3a4b961cf9" />
+              ### Mody University of Science and Technology
+
+### <img width="154" height="157" alt="image" src="https://github.com/user-attachments/assets/0660e064-d190-4e87-b097-ea3a4b961cf9" />
          
 
 # DAA LAB RECORD
