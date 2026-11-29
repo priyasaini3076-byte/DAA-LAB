@@ -174,7 +174,8 @@ for i in range(len(x)):
           y2[i], "\t", round(y3[i], 2), "\t", y4[i])
 
 
- *output* <img width="264" height="182" alt="image" src="https://github.com/user-attachments/assets/8b85b2b3-4bf1-45dd-8eec-5e1f1e3a7fe0" />
+###
+output <img width="264" height="182" alt="image" src="https://github.com/user-attachments/assets/8b85b2b3-4bf1-45dd-8eec-5e1f1e3a7fe0" />
 
 
 
@@ -1379,9 +1380,5 @@ print("Maximum Value:", fractional_knapsack(items, capacity))
  <img width="294" height="220" alt="image" src="https://github.com/user-attachments/assets/ae9816f3-33f9-48a7-907f-c3d2d7adf28b" />
 
 
-### Output Image
-![Program 29 Output](Program29.png)
-
-[Back to Index](#index)
 
 
