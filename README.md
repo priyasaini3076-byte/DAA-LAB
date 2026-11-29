@@ -77,7 +77,7 @@ end = time.time()
 print("Execution Time:", end - start, "seconds")
 ```
 
-### Sample Output
+###  Output
 
  <img width="383" height="37" alt="image" src="https://github.com/user-attachments/assets/54ecbd99-54db-4b2b-a47c-fbb72e585696" />
 
@@ -108,7 +108,7 @@ print("Peak Memory:", peak, "bytes")
 tracemalloc.stop()
 ```
 
-### Sample Output
+###  Output
 
   
 
@@ -174,7 +174,7 @@ for i in range(len(x)):
           y2[i], "\t", round(y3[i], 2), "\t", y4[i])
 
 
-**Sample Output Image:** <img width="264" height="182" alt="image" src="https://github.com/user-attachments/assets/1e7711b6-f844-45a8-a5d8-9977fe65dea4" />
+ *output* <img width="264" height="182" alt="image" src="https://github.com/user-attachments/assets/8b85b2b3-4bf1-45dd-8eec-5e1f1e3a7fe0" />
 
 
 
@@ -750,8 +750,8 @@ def fib(n):
 
 print(fib(5))
 
-### Output Image
-![Program 13 Output]<img width="280" height="226" alt="image" src="https://github.com/user-attachments/assets/21b2501c-8151-4fa1-8973-6884bfbe4f4d" />
+### Output<img width="280" height="226" alt="image" src="https://github.com/user-attachments/assets/cfc56c02-0f3f-462c-8ec4-727603195f4d" />
+
 
 
 
@@ -951,9 +951,8 @@ for i in range(n):
 print("Sorted Array:", arr)
 ```
 
-### Sample Output
 ### Output Image
-![Program 20 Output]![Uploading image.png…]()
+ <img width="639" height="111" alt="image" src="https://github.com/user-attachments/assets/a155507c-93f0-4a89-8dcf-b7f196f3f99b" />
 
 
 
@@ -1377,7 +1376,7 @@ print("Maximum Value:", fractional_knapsack(items, capacity))
 
 ### Sample Output
 
-![Uploading image.png…]()
+ <img width="294" height="220" alt="image" src="https://github.com/user-attachments/assets/ae9816f3-33f9-48a7-907f-c3d2d7adf28b" />
 
 
 ### Output Image
