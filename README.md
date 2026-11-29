@@ -79,7 +79,7 @@ print("Execution Time:", end - start, "seconds")
 
 ### Sample Output
 
-<img width="267" height="54" alt="image" src="https://github.com/user-attachments/assets/1f00e912-6d6d-41c2-88b1-162a9ddd62d5" />
+ <img width="383" height="37" alt="image" src="https://github.com/user-attachments/assets/54ecbd99-54db-4b2b-a47c-fbb72e585696" />
 
 
 [Back to Index](#index)
@@ -157,7 +157,7 @@ X = 4 Y = 30
 X = 5 Y = 25
 ```
 
-**Sample Output Image:** ![Uploading image.png…]()
+**Sample Output Image:** <img width="264" height="182" alt="image" src="https://github.com/user-attachments/assets/60a3346b-76e5-4c6f-a02d-171a63e8d80f" />
 
 
 [Back to Index](#index)
@@ -200,7 +200,8 @@ X	log(x)	x	xlog(x)	x^2
 5 	1.61 	5 	8.05 	25
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 39 16 PM
+**Sample Output Image:** <img width="95" height="125" alt="image" src="https://github.com/user-attachments/assets/d4f7da43-b8b7-40f6-8fd0-919c77b55b14" />
+
 
 [Back to Index](#index)
 
@@ -264,7 +265,8 @@ C -> A D
 D -> B C
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 41 51 PM
+**Sample Output Image:** <img width="93" height="112" alt="image" src="https://github.com/user-attachments/assets/076cbf27-1549-4f7b-805e-a86a9dcd1950" />
+
 
 [Back to Index](#index)
 
@@ -327,7 +329,8 @@ C -> D
 D ->
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 43 11 PM
+**Sample Output Image:** <img width="162" height="129" alt="image" src="https://github.com/user-attachments/assets/aba59c25-3623-4d79-ad3b-ad1b7f9fd2e8" />
+
 
 [Back to Index](#index)
 
@@ -390,7 +393,8 @@ C -> A(3) D(4)
 D -> B(2) C(4)
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 44 32 PM
+**Sample Output Image:** <img width="141" height="109" alt="image" src="https://github.com/user-attachments/assets/bc73cea2-8355-40e2-b9e7-c5176211fea2" />
+
 
 [Back to Index](#index)
 
@@ -453,7 +457,8 @@ C -> D(4)
 D ->
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 45 11 PM
+**Sample Output Image:** <img width="152" height="76" alt="image" src="https://github.com/user-attachments/assets/61b86b2e-57c6-43ab-81a1-c19462bdacfa" />
+
 
 [Back to Index](#index)
 
@@ -527,7 +532,8 @@ BFS Traversal:
 A B C D E
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 48 22 PM
+**Sample Output Image:** <img width="171" height="80" alt="image" src="https://github.com/user-attachments/assets/b3598370-ddb2-48ee-b4be-a34375501e60" />
+
 
 [Back to Index](#index)
 
@@ -600,7 +606,8 @@ DFS Traversal:
 A B D C E
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 49 30 PM
+**Sample Output Image:** <img width="245" height="135" alt="image" src="https://github.com/user-attachments/assets/e605a5f8-e0bd-48db-8a51-5c60267006ea" />
+
 
 [Back to Index](#index)
 
@@ -685,7 +692,8 @@ C = 2
 D = 6
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 52 42 PM
+**Sample Output Image:**![Uploading image.png…]()
+
 
 [Back to Index](#index)
 
