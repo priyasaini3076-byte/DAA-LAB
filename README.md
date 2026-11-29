@@ -1,6 +1,6 @@
          Mody University of Science and Technology School of Engineering and Technology; Lakshmangarh, Rajasthan
 
-        <img width="154" height="157" alt="image" src="https://github.com/user-attachments/assets/0d352d98-1f37-48f8-9ab0-3bce3e525398" />
+    <img width="154" height="157" alt="image" src="https://github.com/user-attachments/assets/0d352d98-1f37-48f8-9ab0-3bce3e525398" />
 
 
 # DAA LAB RECORD
