@@ -692,7 +692,7 @@ C = 2
 D = 6
 ```
 
-**Sample Output Image:**![Uploading image.png…]()
+**Sample Output Image:**<img width="253" height="290" alt="image" src="https://github.com/user-attachments/assets/b7bd8bd5-43cb-4709-8554-01787cd842c5" />
 
 
 [Back to Index](#index)
@@ -797,7 +797,8 @@ C = 1
 D = 6
 ```
 
-**Sample Output Image:** WhatsApp Image 2026-10-26 at 4 53 27 PM
+**Sample Output Image:** <img width="280" height="226" alt="image" src="https://github.com/user-attachments/assets/8b7aa708-1367-4250-85c0-e091334572ba" />
+
 
 [Back to Index](#index)
 
@@ -829,7 +830,8 @@ print(fib(5))
 ```
 
 ### Output Image
-![Program 13 Output](Program13.png)
+![Program 13 Output]<img width="235" height="186" alt="image" src="https://github.com/user-attachments/assets/9152dcb0-b9f3-4fb5-958a-ddba7c1b1cbb" />
+
 
 [Back to Index](#index)
 
@@ -858,7 +860,8 @@ print(fib(5))
 ```
 
 ### Output Image
-![Program 14 Output](Program14.png)
+![Program 14 Output]<img width="367" height="123" alt="image" src="https://github.com/user-attachments/assets/349c331d-015a-4cb5-a3c7-ee33422e86ce" />
+
 
 [Back to Index](#index)
 
@@ -887,7 +890,8 @@ Sum = 30
 ```
 
 ### Output Image
-![Program 15 Output](Program15.png)
+![Program 15 Output]<img width="354" height="165" alt="image" src="https://github.com/user-attachments/assets/a5930edb-d1dc-4f2c-a222-6d03500b3060" />
+
 
 [Back to Index](#index)
 
@@ -920,7 +924,8 @@ Largest = 25
 ```
 
 ### Output Image
-![Program 16 Output](Program16.png)
+![Program 16 Output]<img width="282" height="100" alt="image" src="https://github.com/user-attachments/assets/cae13f9c-1d17-4f47-b38c-ac53a4ad7a7c" />
+
 
 [Back to Index](#index)
 
@@ -950,7 +955,8 @@ Factorial = 120
 ```
 
 ### Output Image
-![Program 17 Output](Program17.png)
+![Program 17 Output]<img width="288" height="114" alt="image" src="https://github.com/user-attachments/assets/0f58f609-5548-4605-866a-09c0bc153e53" />
+
 
 [Back to Index](#index)
 
@@ -984,7 +990,8 @@ Prime Number
 ```
 
 ### Output Image
-![Program 18 Output](Program18.png)
+![Program 18 Output]![Uploading image.png…]()
+
 
 [Back to Index](#index)
 
