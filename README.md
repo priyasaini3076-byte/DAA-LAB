@@ -110,10 +110,7 @@ tracemalloc.stop()
 
 ### Sample Output
 
-```text
-Current Memory: 3992704 bytes
-Peak Memory: 3992904 bytes
-```
+  
 
 **Sample Output Image:** <img width="267" height="54" alt="image" src="https://github.com/user-attachments/assets/8449eb4d-1c22-4058-b20b-33109c24de4e" />
 
@@ -143,21 +140,10 @@ for i in range(len(x)):
     print("X =", x[i], "Y =", y[i])
 ```
 
-### Sample Output
 
-```text
-Simple Line Graph
-X-axis: [1, 2, 3, 4, 5]
-Y-axis: [10, 20, 15, 30, 25]
 
-X = 1 Y = 10
-X = 2 Y = 20
-X = 3 Y = 15
-X = 4 Y = 30
-X = 5 Y = 25
-```
+**Sample Output Image:** <img width="264" height="223" alt="image" src="https://github.com/user-attachments/assets/a1601eed-21a7-4c02-8090-b1405df9bebf" />
 
-**Sample Output Image:** <img width="264" height="182" alt="image" src="https://github.com/user-attachments/assets/60a3346b-76e5-4c6f-a02d-171a63e8d80f" />
 
 
 [Back to Index](#index)
@@ -186,21 +172,10 @@ print("X\tlog(x)\tx\txlog(x)\tx^2")
 for i in range(len(x)):
     print(x[i], "\t", round(y1[i], 2), "\t",
           y2[i], "\t", round(y3[i], 2), "\t", y4[i])
-```
 
-### Sample Output
 
-```text
-Line Graph Data
-X	log(x)	x	xlog(x)	x^2
-1 	0.0 	1 	0.0 	1
-2 	0.69 	2 	1.39 	4
-3 	1.1 	3 	3.3 	9
-4 	1.39 	4 	5.55 	16
-5 	1.61 	5 	8.05 	25
-```
+**Sample Output Image:** <img width="264" height="182" alt="image" src="https://github.com/user-attachments/assets/1e7711b6-f844-45a8-a5d8-9977fe65dea4" />
 
-**Sample Output Image:** <img width="95" height="125" alt="image" src="https://github.com/user-attachments/assets/d4f7da43-b8b7-40f6-8fd0-919c77b55b14" />
 
 
 [Back to Index](#index)
@@ -258,14 +233,9 @@ graph.print_graph()
 
 ### Sample Output
 
-```text
-A -> B C
-B -> A D
-C -> A D
-D -> B C
-```
 
-**Sample Output Image:** <img width="93" height="112" alt="image" src="https://github.com/user-attachments/assets/076cbf27-1549-4f7b-805e-a86a9dcd1950" />
+**Sample Output Image:** <img width="95" height="125" alt="image" src="https://github.com/user-attachments/assets/7f4861e6-9cdb-4f17-a209-9b0ca1f03a14" />
+
 
 
 [Back to Index](#index)
@@ -322,14 +292,10 @@ graph.print_graph()
 
 ### Sample Output
 
-```text
-A -> B C
-B -> D
-C -> D
-D ->
-```
 
-**Sample Output Image:** <img width="162" height="129" alt="image" src="https://github.com/user-attachments/assets/aba59c25-3623-4d79-ad3b-ad1b7f9fd2e8" />
+
+**Sample Output Image:** <img width="93" height="112" alt="image" src="https://github.com/user-attachments/assets/d2072a9a-7f08-49db-90fc-3e2f6fccb1cf" />
+
 
 
 [Back to Index](#index)
@@ -386,14 +352,7 @@ graph.print_graph()
 
 ### Sample Output
 
-```text
-A -> B(5) C(3)
-B -> A(5) D(2)
-C -> A(3) D(4)
-D -> B(2) C(4)
-```
-
-**Sample Output Image:** <img width="141" height="109" alt="image" src="https://github.com/user-attachments/assets/bc73cea2-8355-40e2-b9e7-c5176211fea2" />
+**Sample Output Image:** <img width="162" height="129" alt="image" src="https://github.com/user-attachments/assets/27df46ac-14a1-41cd-96ee-afbc6d938c0c" />
 
 
 [Back to Index](#index)
@@ -450,14 +409,8 @@ graph.print_graph()
 
 ### Sample Output
 
-```text
-A -> B(5) C(3)
-B -> D(2)
-C -> D(4)
-D ->
-```
+**Sample Output Image:** <img width="141" height="109" alt="image" src="https://github.com/user-attachments/assets/6a7d9cc4-f474-4f8f-b2eb-2819edb3441c" />
 
-**Sample Output Image:** <img width="152" height="76" alt="image" src="https://github.com/user-attachments/assets/61b86b2e-57c6-43ab-81a1-c19462bdacfa" />
 
 
 [Back to Index](#index)
@@ -532,7 +485,8 @@ BFS Traversal:
 A B C D E
 ```
 
-**Sample Output Image:** <img width="171" height="80" alt="image" src="https://github.com/user-attachments/assets/b3598370-ddb2-48ee-b4be-a34375501e60" />
+**Sample Output Image:** <img width="152" height="76" alt="image" src="https://github.com/user-attachments/assets/9f53450c-05d6-4eb4-8af5-92150355fc1b" />
+
 
 
 [Back to Index](#index)
@@ -601,12 +555,8 @@ print()
 
 ### Sample Output
 
-```text
-DFS Traversal:
-A B D C E
-```
+**Sample Output Image:** <img width="171" height="80" alt="image" src="https://github.com/user-attachments/assets/1e2f21e7-762d-4b3d-a8dd-f554835de892" />
 
-**Sample Output Image:** <img width="245" height="135" alt="image" src="https://github.com/user-attachments/assets/e605a5f8-e0bd-48db-8a51-5c60267006ea" />
 
 
 [Back to Index](#index)
@@ -684,15 +634,8 @@ for node, dist in distance.items():
 
 ### Sample Output
 
-```text
-Shortest distances from A:
-A = 0
-B = 3
-C = 2
-D = 6
-```
+**Sample Output Image:**<img width="245" height="135" alt="image" src="https://github.com/user-attachments/assets/18b7d67e-d4e5-49b8-b982-b47007bfc0b9" />
 
-**Sample Output Image:**<img width="253" height="290" alt="image" src="https://github.com/user-attachments/assets/b7bd8bd5-43cb-4709-8554-01787cd842c5" />
 
 
 [Back to Index](#index)
@@ -780,24 +723,9 @@ if distance is not None:
         print(node, "=", dist)
 ```
 
-### Sample Output
+### Sample Output<img width="253" height="290" alt="image" src="https://github.com/user-attachments/assets/0c0ac886-dbec-4b81-85a7-07a0a9053b8c" />
 
-```text
-Graph Edges:
-A -> B = 4
-A -> C = 2
-B -> C = -3
-C -> D = 5
-B -> D = 4
-
-Shortest distances from A:
-A = 0
-B = 4
-C = 1
-D = 6
-```
-
-**Sample Output Image:** <img width="280" height="226" alt="image" src="https://github.com/user-attachments/assets/8b7aa708-1367-4250-85c0-e091334572ba" />
+**Sample Output Image:** 
 
 
 [Back to Index](#index)
@@ -821,16 +749,10 @@ def fib(n):
     return dp[n]
 
 print(fib(5))
-```
-
-### Sample Output
-
-```text
-5
-```
 
 ### Output Image
-![Program 13 Output]<img width="235" height="186" alt="image" src="https://github.com/user-attachments/assets/9152dcb0-b9f3-4fb5-958a-ddba7c1b1cbb" />
+![Program 13 Output]<img width="280" height="226" alt="image" src="https://github.com/user-attachments/assets/21b2501c-8151-4fa1-8973-6884bfbe4f4d" />
+
 
 
 [Back to Index](#index)
@@ -855,12 +777,9 @@ print(fib(5))
 
 ### Sample Output
 
-```text
-5
-```
+### Output Image<img width="235" height="186" alt="image" src="https://github.com/user-attachments/assets/6af4d1c7-a1ac-4558-b304-175bfccaa2e0" />
 
-### Output Image
-![Program 14 Output]<img width="367" height="123" alt="image" src="https://github.com/user-attachments/assets/349c331d-015a-4cb5-a3c7-ee33422e86ce" />
+
 
 
 [Back to Index](#index)
@@ -885,12 +804,9 @@ print("Sum =", sum)
 
 ### Sample Output
 
-```text
-Sum = 30
-```
-
 ### Output Image
-![Program 15 Output]<img width="354" height="165" alt="image" src="https://github.com/user-attachments/assets/a5930edb-d1dc-4f2c-a222-6d03500b3060" />
+![Program 15 Output]<img width="367" height="123" alt="image" src="https://github.com/user-attachments/assets/9f4cef40-8a61-4a05-a2f5-c338fb405c93" />
+
 
 
 [Back to Index](#index)
@@ -919,12 +835,9 @@ else:
 
 ### Sample Output
 
-```text
-Largest = 25
-```
-
 ### Output Image
-![Program 16 Output]<img width="282" height="100" alt="image" src="https://github.com/user-attachments/assets/cae13f9c-1d17-4f47-b38c-ac53a4ad7a7c" />
+![Program 16 Output]<img width="354" height="165" alt="image" src="https://github.com/user-attachments/assets/eb01f9f8-5493-4302-b049-78ae45ee2d37" />
+
 
 
 [Back to Index](#index)
@@ -950,12 +863,9 @@ print("Factorial =", fact)
 
 ### Sample Output
 
-```text
-Factorial = 120
-```
-
 ### Output Image
-![Program 17 Output]<img width="288" height="114" alt="image" src="https://github.com/user-attachments/assets/0f58f609-5548-4605-866a-09c0bc153e53" />
+![Program 17 Output]<img width="282" height="100" alt="image" src="https://github.com/user-attachments/assets/49ea69eb-328d-4d76-91dc-0ca25fe9e3a2" />
+
 
 
 [Back to Index](#index)
@@ -984,13 +894,9 @@ else:
 ```
 
 ### Sample Output
-
-```text
-Prime Number
-```
-
 ### Output Image
-![Program 18 Output]<img width="294" height="220" alt="image" src="https://github.com/user-attachments/assets/9924d3e7-30f0-4513-b99e-a1ea711477c1" />
+![Program 18 Output]<img width="288" height="114" alt="image" src="https://github.com/user-attachments/assets/d57c9569-6e1b-4d44-b67f-e755882abf1c" />
+
 
 
 [Back to Index](#index)
@@ -1017,12 +923,9 @@ for i in range(n):
 
 ### Sample Output
 
-```text
-0 1 1 2 3 5 8
-```
-
 ### Output Image
-![Program 19 Output](Program19.png)
+![Program 19 Output]<img width="379" height="102" alt="image" src="https://github.com/user-attachments/assets/f46ec61a-d225-4fee-a0df-bbc06abf7277" />
+
 
 [Back to Index](#index)
 
@@ -1049,13 +952,9 @@ print("Sorted Array:", arr)
 ```
 
 ### Sample Output
-
-```text
-Sorted Array: [1, 2, 3, 5, 8]
-```
-
 ### Output Image
-![Program 20 Output]<img width="639" height="111" alt="image" src="https://github.com/user-attachments/assets/3ad57a74-ca0d-4de6-936d-42e4c93503e9" />
+![Program 20 Output]![Uploading image.png…]()
+
 
 
 [Back to Index](#index)
